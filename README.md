@@ -41,4 +41,5 @@ Tuva Sofie Rusaanes
 
 ## Citation
 Suggested way to cite this project:
+
 Rusaanes, T.S.(2026). Habits and moods, https://github.com/tuva-er-kul/Habits_and_moods
