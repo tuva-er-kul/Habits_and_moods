@@ -11,6 +11,7 @@ The raw dataset contains the following variables:
 * Mood: a scale 1-5, where 1 is terrible and 5 is fantasic. I have used this as an overall rating of how I have felt that day.
 * Energy: a scale 1-10, where 1 is "no energy" and 10 is "full energy".
 * Activities: a long string with all the other recorded variables. In the Dailyo app, the variables are sorted into 8 categories; feelings, sleep, health/lifestyle, hobbies, social, weather, work/study, self-care.
+
 ** Feelings: happy, excited, grateful, relaxed, proud, tired, headache, apathy, boredom, confusion, nervous, angry, stressed, sad, desperate, disappointment, scared.
 ** Sleep: good sleep, average sleep, poor sleep, slept a lot or just few hours. I have not recorded the number of hours slept, only my subjective opinion of the amount of sleep that night.
 ** Health/lifestyle: workout, eat healthy food, drink water, walk (to the supermarked, to the bus), take a walk (only for the purpose of walking, getting some air), bike, yoga/stretching, do an activity to wind down and relax, menstruation, stomach cramps.
@@ -32,7 +33,7 @@ df=pd.read_csv("daylio_export_2026_11_02.csv")
 df=df.drop(columns=["note_title","note","time"])
 df.to_csv("daylio_data.csv", index=False)
 
-The dataset was then cleaned, using the [Datacleaning](https://github.com/tuva-er-kul/Habits_and_moods/blob/scripts/Datacleaning.ipynb) script.
+The dataset was then cleaned, using the [Datacleaning](https://github.com/tuva-er-kul/Habits_and_moods/blob/main/scripts/Datacleaning.ipynb) script.
 
 The cleaned dataset contain the following columns and variable classes:
 * Full date as datetime.
