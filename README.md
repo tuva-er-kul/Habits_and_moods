@@ -6,7 +6,8 @@ The project was created as the exam in Programming and Data Visualization (PSY-3
 
 ## Dataset
 
-I have used the Daylio app to record my days, every day since 13th of January 2024. The dataset goes from this date until 1st of November 2026. The dataset contain variables such as overall mood, feelings, activities, sleep, weather, etc. Everything is self-assessed and may be biased by failing to recall what happened that day (for example, feeling tired when recording the day), or change in subjective preferences over time (for example, what is good sleep).
+I have used the Daylio app to record my days, every day since 13th of January 2024. The dataset goes from this date until 1st of November 2026. The dataset contain variables such as overall mood, feelings, activities, sleep, weather, etc. Everything is self-assessed and may be biased by failing to recall what happened that day (for example, if I feel tired at the time of recording the day), or change in subjective preferences over time (for example, what is good sleep).
+The dataset is not published online due to privacy reasons. A detailed description of the dataset is provided in the [data folder](https://github.com/tuva-er-kul/Habits_and_moods/blod/data/dataset_description.md).
 
 ## Hypotheses
 
