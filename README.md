@@ -22,6 +22,14 @@ Contributions are always welcome!
 Please reach out to me by [email](mailto:tru017@uit.no).
 I am very open for ideas on how to investigate the data even further.
 
+## Installation
+
+The project is conducted in Visual Studio Code, using Jupyter Notebook and Python (v. 3.14.6). The following Python packages are used:
+* Numpy
+* Pandas
+* Matplotlib: Patches, Pyplot
+* Pathlib: Path
+
 ## License
 
 This project is licensed under [GNU General Public License](https://choosealicense.com/licenses/gpl-3.0/).
@@ -37,10 +45,11 @@ Tuva Sofie Rusaanes
 [@tuva-er-kul](https://github.com/tuva-er-kul)
 ### Inspiration:
 [@octokatherine](https://www.github.com/octokatherine) for an awesome README template
+[@clauswilke](https://github.com/clauswilke) for lots of tips in his book about [data visualization](https://clauswilke.com/dataviz/)
 ### Data:
 [Daylio](https://daylio.net/) app for IOS ((C) 2017 RELAXIO s.r.o.)
 
 ## Citation
 Suggested way to cite this project:
 
-Rusaanes, T.S.(2026). Habits and moods, https://github.com/tuva-er-kul/Habits_and_moods
+Rusaanes, T.S.(2026). Habits and moods. Avaliable at Github: https://github.com/tuva-er-kul/Habits_and_moods
