@@ -27,10 +27,10 @@ The raw dataset contains the following variables:
 ** mindblowing knowledge I have aquired that day.
 
 The column with notes contained a lot, so I deleted that column early in the process.
-* code:
-    import pandas as pd
-    df=pd.read_csv("daylio_export_2026_11_02.csv")
-    df=df.drop(columns=["note_title","note","time"])
+* code:\n
+    import pandas as pd\n
+    df=pd.read_csv("daylio_export_2026_11_02.csv")\n
+    df=df.drop(columns=["note_title","note","time"])\n
     df.to_csv("daylio_data.csv", index=False)
 
 The dataset was then cleaned, using the [Datacleaning](https://github.com/tuva-er-kul/Habits_and_moods/blob/main/scripts/Datacleaning.ipynb) script.
