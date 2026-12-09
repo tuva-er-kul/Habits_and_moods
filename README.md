@@ -45,6 +45,7 @@ Tuva Sofie Rusaanes
 [@tuva-er-kul](https://github.com/tuva-er-kul)
 ### Inspiration:
 [@octokatherine](https://www.github.com/octokatherine) for an awesome README template
+
 [@clauswilke](https://github.com/clauswilke) for lots of tips in his book about [data visualization](https://clauswilke.com/dataviz/)
 ### Data:
 [Daylio](https://daylio.net/) app for IOS ((C) 2017 RELAXIO s.r.o.)
