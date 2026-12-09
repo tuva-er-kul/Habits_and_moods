@@ -12,14 +12,14 @@ The raw dataset contains the following variables:
 * Energy: a scale 1-10, where 1 is "no energy" and 10 is "full energy".
 * Activities: a long string with all the other recorded variables. In the Dailyo app, the variables are sorted into 8 categories; feelings, sleep, health/lifestyle, hobbies, social, weather, work/study, self-care.
 
-** Feelings: happy, excited, grateful, relaxed, proud, tired, headache, apathy, boredom, confusion, nervous, angry, stressed, sad, desperate, disappointment, scared.
-** Sleep: good sleep, average sleep, poor sleep, slept a lot or just few hours. I have not recorded the number of hours slept, only my subjective opinion of the amount of sleep that night.
-** Health/lifestyle: workout, eat healthy food, drink water, walk (to the supermarked, to the bus), take a walk (only for the purpose of walking, getting some air), bike, yoga/stretching, do an activity to wind down and relax, menstruation, stomach cramps.
-** Hobbies: watch TV, read (or listen to audiobook), sing, dance, social media, make food (or bake, from scratch), journal (write by hand in a physical book), podcast, travel, knit.
-** Social: met new people, seen people, party, spent time with family/friends/collegues/boyfriend/acquaintances.
-** Weather: sunny, clear sky but no sun (polar night), cloudy, rain, snow, sleet, storm, wind, warm (temperature), icy/slippery.
-** Work: lecture, read, homework, exam, group project, meeting, write (thesis), practical (lab, programming), work (labour or internship).
-** Self-care: haircut, beauty (activities such as shave, face mask, exfoliating, etc.), manicure, pedicure.
+    *  Feelings: happy, excited, grateful, relaxed, proud, tired, headache, apathy, boredom, confusion, nervous, angry, stressed, sad, desperate, disappointment, scared.
+    * Sleep: good sleep, average sleep, poor sleep, slept a lot or just few hours. I have not recorded the number of hours slept, only my subjective opinion of the amount of sleep that night.
+    * Health/lifestyle: workout, eat healthy food, drink water, walk (to the supermarked, to the bus), take a walk (only for the purpose of walking, getting some air), bike, yoga/stretching, do an activity to wind down and relax, menstruation, stomach cramps.
+    * Hobbies: watch TV, read (or listen to audiobook), sing, dance, social media, make food (or bake, from scratch), journal (write by hand in a physical book), podcast, travel, knit.
+    * Social: met new people, seen people, party, spent time with family/friends/collegues/boyfriend/acquaintances.
+    * Weather: sunny, clear sky but no sun (polar night), cloudy, rain, snow, sleet, storm, wind, warm (temperature), icy/slippery.
+    * Work: lecture, read, homework, exam, group project, meeting, write (thesis), practical (lab, programming), work (labour or internship).
+    * Self-care: haircut, beauty (activities such as shave, face mask, exfoliating, etc.), manicure, pedicure.
 * Notes: free-text. It varies what I write, but the topics are often;
 ** more detailed description of the day,
 ** elaboration of the variables I have assessed,
