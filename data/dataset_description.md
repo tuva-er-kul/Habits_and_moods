@@ -21,17 +21,17 @@ The raw dataset contains the following variables:
     * Work: lecture, read, homework, exam, group project, meeting, write (thesis), practical (lab, programming), work (labour or internship).
     * Self-care: haircut, beauty (activities such as shave, face mask, exfoliating, etc.), manicure, pedicure.
 * Notes: free-text. It varies what I write, but the topics are often;
-** more detailed description of the day,
-** elaboration of the variables I have assessed,
-** interesting observations, 
-** mindblowing knowledge I have aquired that day.
+    * more detailed description of the day,
+    * elaboration of the variables I have assessed,
+    * interesting observations, 
+    * mindblowing knowledge I have aquired that day.
 
 The column with notes contained a lot, so I deleted that column early in the process.
-* code:\n
-    import pandas as pd\n
-    df=pd.read_csv("daylio_export_2026_11_02.csv")\n
-    df=df.drop(columns=["note_title","note","time"])\n
-    df.to_csv("daylio_data.csv", index=False)
+* code:
+    * import pandas as pd
+    * df=pd.read_csv("daylio_export_2026_11_02.csv")
+    * df=df.drop(columns=["note_title","note","time"])
+    * df.to_csv("daylio_data.csv", index=False)
 
 The dataset was then cleaned, using the [Datacleaning](https://github.com/tuva-er-kul/Habits_and_moods/blob/main/scripts/Datacleaning.ipynb) script.
 
@@ -43,7 +43,7 @@ The cleaned dataset contain the following columns and variable classes:
 * Sleep quality (good, average, poor) and amount (plenty, little) as strings.
 * Weather as string
 * Boolean variables, indicating whether the variable occured in the "activities" string:
-** Headache
-** Social media (abbreviated some)
-** walk
-** work
+    * Headache
+    * Social media (abbreviated some)
+    * walk
+    * work
